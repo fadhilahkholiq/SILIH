@@ -1,0 +1,57 @@
+# Laravel & Composer
+/vendor/
+/bootstrap/cache/*.php
+!/bootstrap/cache/.gitignore
+/auth.json
+
+# Environment & Secrets
+.env
+.env.*
+!.env.example
+
+# Installation Lock & Runtime State
+/storage/*.key
+/storage/app/installed.lock
+/storage/app/private/*
+!/storage/app/private/.gitignore
+/storage/app/public/*
+!/storage/app/public/.gitignore
+/storage/logs/*
+!/storage/logs/.gitignore
+/storage/pail
+/public/storage
+/database/*.sqlite
+/database/*.sqlite-journal
+
+# Node, Vite & Built Assets (pre-built only in release ZIPs)
+/node_modules/
+/public/build/
+/public/hot
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Testing & Caches
+/.phpunit.cache/
+.phpunit.result.cache
+/coverage/
+
+# Backups, Archives & Temp Files
+*.zip
+*.tar.gz
+*.sql
+*.log
+
+# IDEs & OS Artifacts
+/.fleet/
+/.idea/
+/.nova/
+/.vscode/
+/.zed/
+.phpactor.json
+Homestead.json
+Homestead.yaml
+.DS_Store
+Thumbs.db
+desktop.ini

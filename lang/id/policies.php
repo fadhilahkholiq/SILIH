@@ -1,0 +1,27 @@
+<?php
+
+return [
+    'title' => 'Kebijakan Peminjaman',
+    'subtitle' => 'Atur batas kuota, durasi maksimal, BAST, deposit, dan penangguhan otomatis.',
+    'empty' => 'Belum ada aturan kebijakan tambahan.',
+    'add_policy' => 'Tambah Kebijakan',
+    'edit_policy' => 'Edit Kebijakan',
+    'scope' => 'Cakupan Kebijakan',
+    'global_default' => 'Bawaan Global (Semua Kategori)',
+    'max_active_items' => 'Maks. Item Aktif per Peminjam',
+    'max_loan_days' => 'Maks. Durasi Pinjam (Hari)',
+    'max_renewals' => 'Maks. Perpanjangan',
+    'grace_period_days' => 'Masa Tenggang (Hari)',
+    'auto_suspend_overdue_days' => 'Auto-Suspend Jika Terlambat (Hari)',
+    'require_bast' => 'Wajib Tanda Tangan & BAST',
+    'require_deposit' => 'Wajib Jaminan/Deposit',
+    'saved_success' => 'Kebijakan peminjaman berhasil disimpan.',
+    'deleted_success' => 'Kebijakan kategori berhasil dihapus.',
+    'cannot_delete_global' => 'Kebijakan bawaan global tidak dapat dihapus.',
+    'quota_exceeded' => 'Batas maksimal item aktif per peminjam (:max) terlampaui.',
+    'max_days_exceeded' => 'Durasi peminjaman melebihi batas maksimal (:max hari).',
+    'bast_required' => 'Kebijakan mewajibkan tanda tangan peminjam untuk BAST.',
+    'deposit_required' => 'Kebijakan mewajibkan pencatatan deposit atau jaminan.',
+    'max_renewals_exceeded' => 'Peminjaman telah mencapai batas maksimal perpanjangan (:max kali).',
+    'auto_suspended_overdue' => 'Ditangguhkan otomatis karena keterlambatan pengembalian melewati :days hari.',
+];

@@ -1,0 +1,27 @@
+<?php
+
+return [
+    'title' => 'Lending Policies',
+    'subtitle' => 'Configure item quotas, max loan durations, BAST/deposit requirements, and auto-suspension.',
+    'empty' => 'No category-specific policies configured.',
+    'add_policy' => 'Add Policy',
+    'edit_policy' => 'Edit Policy',
+    'scope' => 'Policy Scope',
+    'global_default' => 'Global Default (All Categories)',
+    'max_active_items' => 'Max Active Items/Borrower',
+    'max_loan_days' => 'Max Loan Duration (Days)',
+    'max_renewals' => 'Max Renewals',
+    'grace_period_days' => 'Grace Period (Days)',
+    'auto_suspend_overdue_days' => 'Auto-Suspend After Overdue (Days)',
+    'require_bast' => 'Require Digital BAST Signature',
+    'require_deposit' => 'Require Deposit/Collateral',
+    'saved_success' => 'Lending policy saved successfully.',
+    'deleted_success' => 'Category policy deleted successfully.',
+    'cannot_delete_global' => 'The global default policy cannot be deleted.',
+    'quota_exceeded' => 'Borrower active item limit (:max) exceeded.',
+    'max_days_exceeded' => 'Loan duration exceeds maximum allowed (:max days).',
+    'bast_required' => 'Policy requires a borrower signature for BAST.',
+    'deposit_required' => 'Policy requires recording a security deposit or ID hold.',
+    'max_renewals_exceeded' => 'Loan has reached the maximum allowed renewals (:max).',
+    'auto_suspended_overdue' => 'Automatically suspended after exceeding :days overdue days.',
+];

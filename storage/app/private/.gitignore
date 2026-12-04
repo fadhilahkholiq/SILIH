@@ -1,0 +1,6 @@
+*
+!.gitignore
+!bast/
+!signatures/
+!inspections/
+!backups/
