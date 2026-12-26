@@ -1,4 +1,4 @@
-# SILIH — Sistem Informasi Layanan Inventaris dan Hak Pakai
+# SILIH
 
 ![](https://img.shields.io/badge/PHP-8.2%2B-777BB4?style=flat-square&logo=php&logoColor=white)
 ![](https://img.shields.io/badge/Laravel-12-FF2D20?style=flat-square&logo=laravel&logoColor=white)
